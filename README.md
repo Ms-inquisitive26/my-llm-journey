@@ -50,6 +50,12 @@ with a local model and building a basic chatbot.
 This was the beginning of my journey into understanding
 how these systems work beyond simply using them.
 
+## 📓 Learning Journal
+
+Documenting my hands-on progress, experiments, and discoveries.
+
+- [Day 1 – My First LLM Experiments](learning-log/day-01.md)
+
 ---
 
 *Still learning. Still experimenting. Always curious.* 🚀
