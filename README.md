@@ -41,6 +41,15 @@ I'll use this section to document:
 
 Learn the concept → Experiment with it → Build something → Document what I discovered.
 
+### Reflection
+
+My first hands-on experience with LLMs!
+I went from setting up the environment to interacting
+with a local model and building a basic chatbot.
+
+This was the beginning of my journey into understanding
+how these systems work beyond simply using them.
+
 ---
 
 *Still learning. Still experimenting. Always curious.* 🚀
